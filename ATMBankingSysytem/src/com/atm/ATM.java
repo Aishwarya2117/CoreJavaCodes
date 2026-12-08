@@ -50,6 +50,41 @@ public class ATM {
 	 return false;
 	}
 	
+	
+	//check balance
+	public void checkBalance() {
+		System.out.println("Your Balance is "+balance +"only!!");
+	}
+	
+	//deposit Money
+	 public void deposit() {
+		 System.out.println("Enter deposit amount");
+		 double amount= sc.nextDouble();
+		 if(amount>0) {
+			 balance=balance+amount;
+			 System.out.println("Amount deposited successfully!!!");
+		 }
+	 }
+	
+	 //Withdraw Money
+	  public void withdraw() {
+		 System.out.println("Enter withdraw amount");
+		  double withdrawAmount=sc.nextDouble();
+		  if(withdrawAmount <=0) {
+			  System.out.println("Invalid amount");
+		  }
+		  else if(withdrawAmount >balance) {
+			  System.out.println("Insufficient balance");
+			   }
+		  else {
+			  balance=balance-withdrawAmount;
+			  System.out.println("Withdraw successfull !!");
+		  }
+	 }
+	 
+	 
+	 
+	//change pin
 	public void changePin() {
 		
 		System.out.println("Enter your current pin");
