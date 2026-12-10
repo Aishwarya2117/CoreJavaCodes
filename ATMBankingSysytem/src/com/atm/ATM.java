@@ -3,11 +3,18 @@ package com.atm;
 import java.util.Scanner;
 
 public class ATM {
+	
+	public double balance = 50000;
+	public int pin = 1710;
+    Scanner sc = new Scanner(System.in);
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-
-	}
+     public static void main(String[] args) {
+		// TODO Auto-generated method 
+      ATM atm =new ATM();
+      
+      atm.login();
+      atm.showMenu();
+      }
 
 	public void showMenu() {
 
@@ -46,14 +53,10 @@ public class ATM {
 			;
 	}
 
-	public double balance = 50000;
-	public int pin = 1710;
-
-	Scanner sc = new Scanner(System.in);
-
+	
 	// pin verification
 
-	public boolean login() {
+	public  boolean login() {
 
 		System.out.println("Welcome to ATM");
 		System.out.println("Enter your pin");
