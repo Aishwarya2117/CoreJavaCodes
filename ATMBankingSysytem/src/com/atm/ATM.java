@@ -12,12 +12,18 @@ public class ATM {
 		// TODO Auto-generated method 
       ATM atm =new ATM();
       
-      atm.login();
+      if(atm.login()) {
       atm.showMenu();
+      }
+      else {
+    	  System.out.println("Access denied");
+      }
       }
 
 	public void showMenu() {
-
+        
+		int choice ;
+		do {
 		System.out.println("=======Welcome to Show Menu of ATM========");
 		System.out.println("1.Check Balance");
 		System.out.println("2.Deposit Money");
@@ -26,7 +32,7 @@ public class ATM {
 		System.out.println("5.Exit");
 
 		System.out.println("Enter your choice:");
-		int choice = sc.nextInt();
+		choice = sc.nextInt();
 		switch (choice) {
 		case 1:// check Balance
 			checkBalance();
@@ -48,9 +54,9 @@ public class ATM {
 
 		default:
 			System.out.println("Invalid choice");
-		}
-		while (choice != 5)
-			;
+		}}
+		while (choice != 5);
+			
 	}
 
 	
@@ -71,7 +77,7 @@ public class ATM {
 
 	// check balance
 	public void checkBalance() {
-		System.out.println("Your Balance is " + balance + "only!!");
+		System.out.println("Your Balance is " + balance + " only!!");
 	}
 
 	// deposit Money
@@ -81,6 +87,10 @@ public class ATM {
 		if (amount > 0) {
 			balance = balance + amount;
 			System.out.println("Amount deposited successfully!!!");
+		}
+		else
+		{
+			System.out.println("Invalid deposit amount!!");
 		}
 	}
 
