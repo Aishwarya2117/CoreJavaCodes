@@ -26,9 +26,46 @@ public class TaskManger {
 			 System.out.println(tasks);
 		 }
 	 }
+	 
 	//update task
+	 public void updateTaskStatus(int id, String status) {
+		 for(Task task :tasks) {
+			 if(task.getId() == id) {
+				 task.setStatus(status);
+				 System.out.println("Task status updated!!");
+				 return;
+			 }
+		 }System.out.println("Task not found !!!");
+		  }
+	 
 	//delete task
+	 public void deleteTask(int id) {
+		 for(Task task:tasks) {
+			 if(task.getId()==id) {
+				 tasks.remove(task);
+				 System.out.println("Task deleted successfully !!");
+				 return;
+			 }
+		 }
+		 System.out.println("Task not found !!");
+		 }
+	 
 	//progress percentage
+	 public void showProgress() {
+		 if(tasks.isEmpty()) {
+			 System.out.println("No Task available!!");
+		 }
+		 int completed=0;
+		 for(Task task:tasks) {
+			 if(task.getStatus().equals("completed")) {
+				 completed++;
+			 }
+		 } 
+		 double percentage= (completed *100)/tasks.size();
+		 System.out.println("Total Tasks :"+ tasks.size());
+		 System.out.println("Total completed tasks :"+completed);
+		 System.out.println("Task completion "+ percentage + " % ");
+	 }
 	//exit
 
 }
