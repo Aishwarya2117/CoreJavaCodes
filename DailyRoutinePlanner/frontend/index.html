@@ -1,31 +1,80 @@
 <!DOCTYPE html>
 <html>
+
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daily Routine Planner</title>
+	<title>Daily Routine Planner</title>
 	<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
 	<div class="container">
-	<header>
-    <h1>Daily Routine Planner</h1>
-    <p>Plan your day. Track your progress. Grow every day.</p>
-	<h3 id="todayDate""></h3>
+		<header>
+			<h1>Daily Routine Planner</h1>
+			<p>Plan your day. Track your progress. Grow every day.</p>
+			<h3 id="todayDate""></h3>
 		</header>
-				</div>
+		
+		<!--Dashboard-->
+		<section class="dashboard">
+			<div class="card">
+				<h3>Total Tasks</h3>
+				<h2 id="totaltasks">0</h2>
+			</div>
+			
+			<div class="card">
+				<h3>Completed</h3>
+				<h2 id="completedTasks">0</h2>
+			</div>
+			
+			<div class="card">
+				<h3>Daily Progress</h3>
+				<h2 id="progress">0%</h2>
+			</div>
+			
+		</section>
+		
 	<!-- Add task-->
- <section class="task-form">
-	<h2>Add New Task </h2>
-	<form id="'taskform">
-		<input type="text" id="taskName" placeholder="Enter task name" required>
-		<input type="date" id="taskDate" required>
-		  
-		<button type="submit">Add task+</button>
-		</form>
- </section>
- 
- <section
-</body>
+ <section class=" task-form">
+				<h2>Add New Task </h2>
+				<form id="'taskform">
+					<input type="text" id="taskName" placeholder="Enter task name" required>
+					<input type="date" id="taskDate" required>
+
+					<button type="submit">Add task+</button>
+				</form>
+				</section>
+
+			<!--Task List-->	
+			<section class="task-section">
+				<h2>My Tasks</h2>
+				<table>
+					<thead>
+						<tr>
+							<th>ID</th>
+				     		<th>Task Name</th>
+							<th>Date</th>
+							<th>Status</th>	
+							<th>Progress</th>	
+							<th>Action</th>																			
+						</tr>
+					</thead>
+					<tbody id="taskList"></tbody>
+				</table>
+			</section>
+			
+			<!--Progress-->
+				<section class="progress-section">
+					<h2>Daily Completion</h2>
+					<div class="progress-bar">
+						<div id="progressFill"></div>
+					</div>
+					<p id="progressext">0%</p>
+				</section>
+				</div> 
+				<script src="script.js"></script>
+			</body>
+
 </html>
