@@ -19,7 +19,7 @@ header{
 	
 }
 .dashboard{
-	
+	display: flex;
 }
 .card{
 	
@@ -28,5 +28,8 @@ header h1{
 	
 }
  task-form{
+	
+ }
+ .task-section{
 	
  }
