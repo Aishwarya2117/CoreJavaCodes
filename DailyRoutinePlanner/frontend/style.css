@@ -8,8 +8,8 @@
 
  body {
 	font-family: Arial, Helvetica, sans-serif;
-	background-color:bisque;
-	color:blueviolet;
+	background-color:blanchedalmond;
+	color:black;
 }
 
  .container{
@@ -70,4 +70,84 @@ header p{
 	margin-bottom: 20px;
 	
  }
+ /* Form */
+ #taskForm{
+	display: flex;
+	gap: 15px;
+	flex-wrap: wrap;
+ }
+ input,select{
+	padding: 12px;
+	border: 2px solid #ccc;
+	border-radius: 6px;
+	font-size: 15px;
+	gap: 10px;
+ }
+ input [type="text"]{
+	flex: 2;
+	min-width: 180px;
+ }
+  input [type="date"]{
+	flex: 1;
+	min-width: 160px;
+  }
+  
+  button{
+	padding: 12px 20px;
+	background-color:darkgoldenrod;
+	color: white;
+	border:#555;
+	border-color: #555;
+	border-radius: 6px;
+	font-size: 15px;
+	cursor: pointer;
+	
+  }
+  
+  button:hover{
+	background-color: #344f99;
+  }
+  
+  /*Table*/
+  table{
+	width: 100%;
+	border-collapse: collapse;
+  }
+  thead{
+	background-color:indianred;
+	color: black;
+  }
+  th,td{
+	padding: 10px;
+	text-align: center;
+	border-bottom: 1px solid #ddd;
+  }
+   tbody tr:hover{
+	background-color: #f1f4fa;
+	
+   }
+   td select {
+       max-width: 125px;
+   }
+
+ /* progress bar*/
+ .progress-bar{
+	width: 100%;
+	height: 20px;
+	background-color:#4a69bd;
+	border-radius: 20px;
+	margin-bottom: 12px;
+	overflow: hidden;
+ }
  
+ #progressFill{
+	width: 0%;
+	height: 100%;
+	background-color: #2ecc71;
+	transition: width 0.4s ease;
+ }
+ 
+ #progressText {
+     font-weight: bold;
+     text-align: center;
+ }
